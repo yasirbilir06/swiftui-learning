@@ -11,7 +11,10 @@ import SwiftUI
 struct DetailsViewApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ButtonFirstView()
+            
+          
+           
         }
     }
 }
